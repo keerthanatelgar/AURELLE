@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURELLE | Happy Skin Club</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bubbles" id="bubbles" aria-hidden="true"></div>
+
+  <header>
+    <a class="logo" href="#home">AURELLE</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <div class="page" data-page="home">
+      <section class="hero">
+        <div>
+          <h1>Skin care with a <em>little magic.</em></h1>
+          <p>Gentle everyday favourites, served by a very cheerful crew.</p>
+          <a class="btn" href="#collections">Meet the crew</a>
+        </div>
+        <div class="stage" id="heroStage"></div>
+      </section>
+
+      <section class="story" id="story">
+        <div class="sticky">
+          <div class="scene" id="scene"></div>
+          <div class="story-text">
+            <small id="storyStep"></small>
+            <h2 id="storyTitle"></h2>
+            <p id="storyText"></p>
+            <div class="bar"><i id="bar"></i></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- COLLECTIONS -->
+    <section class="page" data-page="collections">
+      <h2>The collection</h2>
+      <div class="filters" id="filters">
+        <button class="active" data-f="all">All</button>
+        <button data-f="cleanse">Cleanse</button>
+        <button data-f="treat">Treat</button>
+        <button data-f="moisturise">Moisturise</button>
+      </div>
+      <div class="grid" id="products"></div>
+    </section>
+
+    <!-- PRODUCT DETAILS -->
+    <section class="page" data-page="product">
+      <div class="detail" id="detail"></div>
+    </section>
+
+    <!-- INGREDIENTS -->
+    <section class="page" data-page="ingredients">
+      <h2>Ingredient garden</h2>
+      <p class="sub">Tap a friend to hear what it does.</p>
+      <div class="grid" id="garden"></div>
+      <p class="speech" id="speech" aria-live="polite">Hello! Pick one of us.</p>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="page" data-page="reviews">
+      <h2>Customer reviews</h2>
+      <p class="sub">Sample layout: replace these with real customer reviews before launch.</p>
+      <div class="grid">
+        <blockquote class="box reveal"><span>★★★★★</span><p>[Your customer's review about texture goes here.]</p><cite>Sample review</cite></blockquote>
+        <blockquote class="box reveal"><span>★★★★★</span><p>[Your customer's review about daily use goes here.]</p><cite>Sample review</cite></blockquote>
+        <blockquote class="box reveal"><span>★★★★☆</span><p>[Your customer's review about packaging goes here.]</p><cite>Sample review</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="page" data-page="about">
+      <h2>About AURELLE</h2>
+      <p class="sub">A concept brand built on one idea: skincare should feel simple and joyful.</p>
+      <div class="grid">
+        <div class="box reveal"><h3>Keep it simple</h3><p>Three easy steps instead of a crowded shelf.</p></div>
+        <div class="box reveal"><h3>Be clear</h3><p>Every product lists what is inside and how to use it.</p></div>
+        <div class="box reveal"><h3>Have fun</h3><p>A routine you enjoy is easier to keep.</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="page" data-page="contact">
+      <h2>Say hello</h2>
+      <form class="box" id="form">
+        <label>Name <input required></label>
+        <label>Email <input type="email" required></label>
+        <label>Message <textarea rows="4" required></textarea></label>
+        <button class="btn">Send</button>
+        <p id="formMsg" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>AURELLE · Concept website</footer>
+  <script src="script.js"></script>
+</body>
+</html>
